@@ -1,0 +1,16 @@
+C:\Users\nicol\Documents\Aprendiendo JAVA\forohub\src\main\java\com\alura\forohub\controller\AutenticacionController.java
+C:\Users\nicol\Documents\Aprendiendo JAVA\forohub\src\main\java\com\alura\forohub\controller\TopicoController.java
+C:\Users\nicol\Documents\Aprendiendo JAVA\forohub\src\main\java\com\alura\forohub\domain\topico\DatosActualizarTopico.java
+C:\Users\nicol\Documents\Aprendiendo JAVA\forohub\src\main\java\com\alura\forohub\domain\topico\DatosListadoTopico.java
+C:\Users\nicol\Documents\Aprendiendo JAVA\forohub\src\main\java\com\alura\forohub\domain\topico\DatosRegistroTopico.java
+C:\Users\nicol\Documents\Aprendiendo JAVA\forohub\src\main\java\com\alura\forohub\domain\topico\Topico.java
+C:\Users\nicol\Documents\Aprendiendo JAVA\forohub\src\main\java\com\alura\forohub\domain\topico\TopicoRepository.java
+C:\Users\nicol\Documents\Aprendiendo JAVA\forohub\src\main\java\com\alura\forohub\domain\usuario\DatosAutenticacionUsuario.java
+C:\Users\nicol\Documents\Aprendiendo JAVA\forohub\src\main\java\com\alura\forohub\domain\usuario\Usuario.java
+C:\Users\nicol\Documents\Aprendiendo JAVA\forohub\src\main\java\com\alura\forohub\domain\usuario\UsuarioRepository.java
+C:\Users\nicol\Documents\Aprendiendo JAVA\forohub\src\main\java\com\alura\forohub\ForohubApplication.java
+C:\Users\nicol\Documents\Aprendiendo JAVA\forohub\src\main\java\com\alura\forohub\infra\security\AutenticacionService.java
+C:\Users\nicol\Documents\Aprendiendo JAVA\forohub\src\main\java\com\alura\forohub\infra\security\DatosJWTToken.java
+C:\Users\nicol\Documents\Aprendiendo JAVA\forohub\src\main\java\com\alura\forohub\infra\security\SecurityConfigurations.java
+C:\Users\nicol\Documents\Aprendiendo JAVA\forohub\src\main\java\com\alura\forohub\infra\security\SecurityFilter.java
+C:\Users\nicol\Documents\Aprendiendo JAVA\forohub\src\main\java\com\alura\forohub\infra\security\TokenService.java
